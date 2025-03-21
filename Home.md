@@ -59,13 +59,21 @@ and the wire is coming out on the bottom right hand corner.
 
 * then for the wire coming out of the fan
 
-* cut the wire down to 13 cm using a ruler
+* cut the wire down to 12 cm using a ruler
 
 * use the tool required to cut some of the rubber off of the cable about 1cm bare wire
 
-* then for crimping grab your tool
+* then for crimping grab your red crimping tool and use the 1.6 setting to crimp together
 
-* 
+* once this is done put your metal things into the white way connectors placing the 
+
+* now your fan is securely in place get your button and sticky dots.
+
+*  add the sticky dot to the bottom of the button and place onto the hat
+
+* next get your top casing and slide onto the top until secured 
+
+* now done add your top screws into place to hold it all together there should be two
 
 
 
