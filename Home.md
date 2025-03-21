@@ -10,14 +10,15 @@ memory card.
 
 * first screw the bottom screws into you bottom casing 
 
+
+* put the raspberry pie board into the side casing sliding it into place with the raspberry pie
+ until its securly lined upto all the holes in your bottom casing.
+
 * Get your parts
 middle screws
 side pannel
 heat sync
-raspberry pie which you should already have 
 
-* put the raspberry pie board into the side casing sliding it into place with the raspberry pie
- until its securly lined upto all the holes in your bottom casing.
 
 * add the middle screws to secure it down
 
