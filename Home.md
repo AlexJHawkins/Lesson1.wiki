@@ -3,10 +3,10 @@
 ## Checklist for Adaptors
 
 * Get your parts 
-bottom case
-raspberry pie 
-bottom screws
-memory card 
+bottom case,
+raspberry pie, 
+bottom screws,
+memory card. 
 
 * first screw the bottom screws into you bottom casing 
 
@@ -30,9 +30,41 @@ raspberry pie which you should already have
 After this process...
 
 * Get your parts
-top hat mother board
-top screws 
-pcb screws
+top hat mother board,
+top screws, 
+pcb screws,
+battery's.
+
+* add your battery into the slot on the hat
+
+* place the hat into the slot on side pannel line up the pins and gently push down until firmly in place 
+
+* once this is done add two top screws and two pcb screws
+
+* remove any stickers over the buzzer
+
+Now moving onto the fans 
+
+* Get your parts
+,fan,
+fan side casing,
+fan screws,
+fan bolts.
+
+* on the fan you will find two arrows make sure the arrow is pointing outwards 
+and the wire is coming out on the bottom right hand corner.
+
+* once lined up put your screw through the hole and place your bolt on make sure this is tightly secured
+
+* then for the wire coming out of the fan
+
+* cut the wire down to 13 cm using a ruler
+
+* use the tool required to cut some of the rubber off of the cable about 1cm bare wire
+
+* then for crimping grab your tool
+
+* 
 
 
 
