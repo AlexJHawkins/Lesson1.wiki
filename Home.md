@@ -4,7 +4,8 @@
 
 * Get your parts 
 
-![IMG_5107](https://github.com/user-attachments/assets/a3905737-25ca-4a84-8d72-369854efc2e1)
+![425567149-a3905737-25ca-4a84-8d72-369854efc2e1 (1)](https://github.com/user-attachments/assets/6338b26f-ef1d-4931-aa68-1109476f4d09)
+
 
 
 
