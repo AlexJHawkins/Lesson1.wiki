@@ -15,9 +15,9 @@
  until its securly lined upto all the holes in your bottom casing.
 
 * Get your parts
-middle screws
-side pannel
-heat sync
+  * Middle screws
+  * Side pannel
+  * Heat sync
 
 
 * add the middle screws to secure it down
