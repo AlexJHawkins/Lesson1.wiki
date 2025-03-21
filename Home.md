@@ -2,11 +2,11 @@
 
 ## Checklist for Adaptors
 
-* Get your parts 
-bottom case,
-raspberry pie, 
-bottom screws,
-memory card. 
+* Get the parts 
+  * Bottom case
+  * Raspberry Pi
+  * Bottom Screws x4
+  * Memory Card 
 
 * first screw the bottom screws into you bottom casing 
 
