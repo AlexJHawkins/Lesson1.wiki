@@ -31,10 +31,10 @@ heat sync
 After this process...
 
 * Get your parts
-top hat mother board,
-top screws, 
-pcb screws,
-battery's.
+  * Top hat mother board
+  * Top screws 
+  * Pcb screws
+  * Battery's
 
 * add your battery into the slot on the hat
 
@@ -47,10 +47,10 @@ battery's.
 Now moving onto the fans 
 
 * Get your parts
-,fan,
-fan side casing,
-fan screws,
-fan bolts.
+  * Fan
+  * Fan side casing
+  * Fan screws
+  * Fan bolts
 
 * on the fan you will find two arrows make sure the arrow is pointing outwards 
 and the wire is coming out on the bottom right hand corner.
